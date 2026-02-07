@@ -1,11 +1,26 @@
 # LiveKit AVClient
 
+[![Latest Version](https://img.shields.io/github/v/tag/BrewerSeth/fvtt-module-avclient-livekit?label=version)](https://github.com/BrewerSeth/fvtt-module-avclient-livekit/releases)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/BrewerSeth/fvtt-module-avclient-livekit/release-fvtt-module.yml?branch=main)](https://github.com/BrewerSeth/fvtt-module-avclient-livekit/actions/workflows/release-fvtt-module.yml)
+
+> **Note: This is a fork**
+>
+> This repository is a fork of [bekriebel/fvtt-module-avclient-livekit](https://github.com/bekriebel/fvtt-module-avclient-livekit), the original LiveKit AVClient module created by [Brint E. Kriebel](https://github.com/bekriebel). All credit for the original module goes to the original author.
+>
+> **Why this fork exists:** This fork serves as a learning project for exploring AI-assisted development workflows using [SpecKit](https://github.com/BrewerSeth/speckit) and [Claude Code](https://claude.ai/claude-code). The goal is to transparently document how AI tools can be used in software development while contributing improvements back to the community.
+>
+> For the original module with official support, please visit the [upstream repository](https://github.com/bekriebel/fvtt-module-avclient-livekit).
+
+---
+
+**Original project links:**
+
 [![Join our Discord](https://img.shields.io/discord/909201876740890694?color=5865F2&logo=discord&logoColor=white)](https://discord.gg/Tcp9JtbpC5)
 [![Become a Patron](https://img.shields.io/badge/support-patreon-orange.svg?logo=patreon)](https://tavern.at/patreon)
 [![Donate via Ko-Fi](https://img.shields.io/badge/donate-ko--fi-red.svg?logo=ko-fi)](https://ko-fi.com/bekit)
-[![Latest Version](https://img.shields.io/github/v/tag/bekriebel/fvtt-module-avclient-livekit?label=version)](https://github.com/bekriebel/fvtt-module-avclient-livekit/releases)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/bekriebel/fvtt-module-avclient-livekit/release-fvtt-module.yml?branch=main)](https://github.com/bekriebel/fvtt-module-avclient-livekit/actions/workflows/release-fvtt-module.yml)
-[![Download Count](https://img.shields.io/github/downloads/bekriebel/fvtt-module-avclient-livekit/latest/fvtt-module-avclient-livekit.zip)](https://github.com/bekriebel/fvtt-module-avclient-livekit/releases)
+[![Original Repo](https://img.shields.io/badge/upstream-bekriebel%2Ffvtt--module--avclient--livekit-blue)](https://github.com/bekriebel/fvtt-module-avclient-livekit)
+
+---
 
 ## About
 
@@ -25,7 +40,7 @@ A replacement for the native SimplePeer / EasyRTC A/V client in FoundryVTT. The 
 
 ## Installation
 
-You can install this module by using the following manifest URL: https://github.com/bekriebel/fvtt-module-avclient-livekit/releases/latest/download/module.json
+You can install this module by using the following manifest URL: <https://github.com/BrewerSeth/fvtt-module-avclient-livekit/releases/latest/download/module.json>
 
 ## Configuration
 
@@ -61,17 +76,17 @@ A GM can now split the party!
 
 To start a breakout room, right-click on the player you would like to break out in the player list and select `Start A/V breakout`. You will join a different A/V session with that user. You can now right-click on other users and pull them into the breakout room, or start yet another breakout room with another user.
 
-![start breakout example](https://raw.githubusercontent.com/bekriebel/fvtt-module-avclient-livekit/main/images/example_start-breakout.png)
+![start breakout example](https://raw.githubusercontent.com/BrewerSeth/fvtt-module-avclient-livekit/main/images/example_start-breakout.png)
 
 Though the GM will always join the breakout room on creation, they can leave the breakout room themselves by right-clicking on their own username and selecting `Leave A/V Breakout`. Users can also leave a breakout at any time by right-clicking on their own name, and the GM can end all breakout rooms by selecting `End all A/V breakouts`.
 
-![start breakout example](https://raw.githubusercontent.com/bekriebel/fvtt-module-avclient-livekit/main/images/example_end-breakout.png)
+![start breakout example](https://raw.githubusercontent.com/BrewerSeth/fvtt-module-avclient-livekit/main/images/example_end-breakout.png)
 
 ## Running your own LiveKit server
 
 There are several examples available for launching your own livekit server:
 
-- [User created guides for FoundryVTT](https://github.com/bekriebel/fvtt-module-avclient-livekit/wiki)
+- [User created guides for FoundryVTT](https://github.com/BrewerSeth/fvtt-module-avclient-livekit/wiki)
 - [LiveKit Getting Started](https://docs.livekit.io/guides/getting-started)
 - [Deploy to a VM (GCP/AWS/Digital Ocean/Linode/Vultr/etc)](https://docs.livekit.io/deploy/vm)
 - [Deploy to Kubernetes](https://docs.livekit.io/deploy/kubernetes)
